@@ -1,0 +1,54 @@
+# Git ignore file for Frisaan
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+storage/rate_limit.json
+storage/*.tmp
+
+# Vendor
+vendor/
+
+# Node modules (if using npm scripts)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+
+# Cache files
+.cache/
+
+# Compiled PHP files
+*.phtml
+
+# Session files
+sessions/
+
+# Uploaded files (except defaults)
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# Dependencies
+composer.lock
+package-lock.json
+yarn.lock
